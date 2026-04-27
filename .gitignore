@@ -1,0 +1,50 @@
+# Секреты
+.env
+.env.local
+.env.*.local
+*.session
+*.session-journal
+sessions/
+session_data.json
+phones.json
+
+# Базы данных и логи
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+logs/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Локальные временные
+tmp/
+uploads/
+*.tmp
+*.bak
+
+# Скачанные бинарники
+cloudflared.exe
